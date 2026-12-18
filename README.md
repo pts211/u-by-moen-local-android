@@ -8,9 +8,7 @@ your Wi-Fi details during setup, in place of the Moen app. It is one
 step of [Local Control for U by Moen](https://github.com/pts211/ha-u-by-moen-local),
 which moves a shower from Moen's cloud to your own Home Assistant.
 
-**In development.** Earlier versions set up the author's two
-controllers. The signed releases, from 0.6.0, have been installed on
-one phone. A setup has not yet been run with one of them.
+**Early release.** It has had little testing beyond one household.
 
 On the phone the app is called **U by Moen Local**.
 
@@ -79,6 +77,5 @@ install over a released version, which is signed with the release key.
 
 ## Reporting problems
 
-Open an issue here. This repository is a generated copy: the project
-is developed elsewhere, so please open issues and not pull requests.
-No licence has been chosen yet.
+Please open an issue. Pull requests cannot be merged here: the files in
+this repository are published from another source.
