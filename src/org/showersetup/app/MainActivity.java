@@ -273,7 +273,7 @@ public class MainActivity extends Activity {
         copyDetails = button(progress, R.string.copy_details, "details-copy", false);
         copyDetails.setVisibility(View.GONE);
         copyDetails.setOnClickListener(v -> ((ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE))
-                .setPrimaryClip(ClipData.newPlainText("Shower setup log", record.toString())));
+                .setPrimaryClip(ClipData.newPlainText("U by Moen Local setup log", record.toString())));
         details = text(progress, "", 12);
         details.setTypeface(android.graphics.Typeface.MONOSPACE);
         details.setTextIsSelectable(true);

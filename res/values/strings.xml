@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Shower setup</string>
+    <string name="app_name">U by Moen Local</string>
 
     <string name="welcome_title">Start in Home Assistant</string>
-    <string name="welcome_steps">1. Open Home Assistant on this phone.\n\n2. Open the shower setup add-on.\n\n3. Choose Set up with the Android app.\n\nThis app opens again with the next step.</string>
+    <string name="welcome_steps">1. Open Home Assistant on this phone.\n\n2. Open the app Local Control for U by Moen.\n\n3. Choose Set up with the Android app.\n\nThis app opens again with the next step.</string>
     <string name="paste">If the page did not open this app, copy its setup link and paste it here.</string>
     <string name="local_note">Only for a shower that already runs local firmware, for example after a factory reset. A shower on its original firmware cannot be set up this way.</string>
     <string name="local_go">Set up without Home Assistant</string>

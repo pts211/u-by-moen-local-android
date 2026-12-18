@@ -9,8 +9,10 @@ step of [Local Control for U by Moen](https://github.com/pts211/ha-u-by-moen-loc
 which moves a shower from Moen's cloud to your own Home Assistant.
 
 **In development.** Earlier versions set up the author's two
-controllers. Version 0.6.0 is the first signed release and has not yet
-been run on a phone.
+controllers. The signed releases, from 0.6.0, have been installed on
+one phone. A setup has not yet been run with one of them.
+
+On the phone the app is called **U by Moen Local**.
 
 ## What it does
 
