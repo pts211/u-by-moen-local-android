@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shower setup</string>
+
+    <string name="welcome_title">Start in Home Assistant</string>
+    <string name="welcome_steps">1. Open Home Assistant on this phone.\n\n2. Open the shower setup add-on.\n\n3. Choose Set up with the Android app.\n\nThis app opens again with the next step.</string>
+    <string name="paste">If the page did not open this app, copy its setup link and paste it here.</string>
+    <string name="local_note">Only for a shower that already runs local firmware, for example after a factory reset. A shower on its original firmware cannot be set up this way.</string>
+    <string name="local_go">Set up without Home Assistant</string>
+
+    <string name="step_wifi">Step 1 of 2</string>
+    <string name="wifi_title">Choose the shower\'s Wi-Fi</string>
+    <string name="wifi_intro">Pick the home network the shower should join, then enter its password.</string>
+    <string name="wifi_none">No networks are listed yet. Scan again, or choose Other network and type the name.</string>
+    <string name="wifi_no_permission">Android only lists nearby networks for apps allowed to use location. Type the network name instead.</string>
+    <string name="wifi_off">Wi-Fi is off on this phone. Turn it on and scan again, or type the network name.</string>
+    <string name="wifi_pick">Pick a network or type its name first.</string>
+    <string name="wifi_need_password">Enter the Wi-Fi password.</string>
+    <string name="wifi_spaces">The name or password starts or ends with a space. Fix it, or tap Next again to use it as typed.</string>
+    <string name="other_network">Other network</string>
+    <string name="five_only">  (5 GHz only, may not work)</string>
+    <string name="ssid">Wi-Fi name</string>
+    <string name="rescan">Scan again</string>
+    <string name="password">Wi-Fi password</string>
+    <string name="next">Next</string>
+
+    <string name="step_controller">Step 2 of 2</string>
+    <string name="controller_title">Enter the controller\'s PIN</string>
+    <string name="controller_intro">On the controller, hold Temperature Up until it shows a PIN of four or six characters. Stay close to it and enter the PIN here.</string>
+    <string name="pin">PIN on the controller</string>
+    <string name="name">Shower name</string>
+    <string name="serial">Controller serial number</string>
+    <string name="go">Set up shower</string>
+    <string name="back">Back</string>
+
+    <string name="working">Setting up</string>
+    <string name="sent_title">Details sent</string>
+    <string name="failed_title">Setup stopped</string>
+    <string name="stage_join">Connect to the controller</string>
+    <string name="stage_serial">Read its serial number</string>
+    <string name="stage_send">Check the PIN and send the details</string>
+    <string name="stage_wifi">Controller joins your Wi-Fi</string>
+    <string name="stage_wifi_named">Controller joins %1$s</string>
+    <string name="joining">Approve the Wi-Fi prompt that names a Moen network.</string>
+    <string name="finding">Reading the controller\'s serial number.</string>
+    <string name="sending">Checking the PIN and sending the details, encrypted.</string>
+    <string name="done">The controller accepted the details and is joining %1$s. Return to Home Assistant to see it connect.\n\nIf the controller shows a warning and asks for Wi-Fi setup again, it could not join that network.</string>
+    <string name="done_local">The controller accepted the details and is joining %1$s. When it shows its clock, add it in Home Assistant as a HomeKit device.\n\nIf the controller shows a warning and asks for Wi-Fi setup again, it could not join that network.</string>
+    <string name="no_controller">No controller setup network was found. Check that the controller shows a PIN and stay close to it.</string>
+    <string name="need_serial">The serial number could not be read. Enter it from the controller\'s Technical Information screen and try again.</string>
+    <string name="retry">Try again</string>
+    <string name="show_details">Show details</string>
+    <string name="hide_details">Hide details</string>
+    <string name="copy_details">Copy details</string>
+</resources>
